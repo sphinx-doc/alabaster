@@ -111,6 +111,16 @@
     {% endif %}
 
     {% if theme_analytics_id %}
+    {% if (theme_analytics_id ~ '').startswith('G-') %}
+    <script async src="https://www.googletagmanager.com/gtag/js?id={{ theme_analytics_id|e }}"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', '{{ theme_analytics_id|e }}');
+    </script>
+    {% else %}
     <script>
 
       var _gaq = _gaq || [];
@@ -126,5 +136,6 @@
       })();
 
     </script>
+    {% endif %}
     {% endif %}
 {%- endblock %}

@@ -111,8 +111,8 @@ Third-party services (GitHub, Travis-CI, etc etc) and related badges or
 banners.
 
 * ``analytics_id``: Set to your `Google Analytics
-  <https://marketingplatform.google.com/about/analytics/>`_ ID (e.g. ``UA-#######-##``) to enable
-  tracking.
+  <https://marketingplatform.google.com/about/analytics/>`_ ID (e.g.
+  ``G-XXXXXXXXXX`` or legacy ``UA-#######-##``) to enable tracking.
 * ``badge_branch``: Set which branch is used in the Travis, CodeCov, etc
   badges.
 * ``codecov_button``: ``true``, ``false`` or a Github-style ``"account/repo"``
