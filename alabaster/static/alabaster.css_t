@@ -610,6 +610,10 @@ div.sphinxsidebar {
         color: {{ theme_narrow_sidebar_link }};
     }
 
+    div.sphinxsidebar ul {
+        color: {{ theme_narrow_sidebar_fg }};
+    }
+
     div.sphinxsidebar p.logo {
         display: none;
     }
