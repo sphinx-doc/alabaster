@@ -9,7 +9,18 @@
 
   {# Deprecated in favor of html_baseurl (pageurl). This is already set in the basic theme #}
   {% if theme_canonical_url and not pageurl %}
-    <link rel="canonical" href="{{ theme_canonical_url }}{{ pagename }}.html" />
+    {%- if builder == 'dirhtml' %}
+      {%- if pagename == 'index' %}
+        {%- set canonical_page = '' %}
+      {%- elif pagename.endswith('/index') %}
+        {%- set canonical_page = pagename[:-5] %}
+      {%- else %}
+        {%- set canonical_page = pagename ~ '/' %}
+      {%- endif %}
+    {%- else %}
+      {%- set canonical_page = pagename ~ '.html' %}
+    {%- endif %}
+    <link rel="canonical" href="{{ theme_canonical_url }}{{ canonical_page }}" />
   {% endif %}
 {% endblock %}
 
