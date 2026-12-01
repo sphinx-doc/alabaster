@@ -708,11 +708,11 @@ table.docutils.citation, table.docutils.citation td, table.docutils.citation th 
     display: inline;
 }
 
-nav#rellinks {
+nav.rellinks {
     float: right;
 }
 
-nav#rellinks li+li:before {
+nav.rellinks li+li:before {
     content: "|";
 }
 
