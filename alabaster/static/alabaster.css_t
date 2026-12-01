@@ -285,7 +285,7 @@ a.headerlink:hover {
     background: {{ theme_anchor_hover_bg }};
 }
 
-div.body p, div.body dd, div.body li {
+div.body p, div.body dd, div.body li, div.body dt {
     line-height: 1.4em;
 }
 
