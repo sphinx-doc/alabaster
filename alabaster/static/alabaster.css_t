@@ -501,7 +501,6 @@ blockquote {
 }
 
 ul, ol {
-    /* Matches the 30px from the narrow-screen "li > ul" selector below */
     margin: 10px 0 10px 30px;
     padding: 0;
 }
@@ -654,13 +653,8 @@ div.sphinxsidebar {
         display: none;
     }
 
-    ul {
+    :where(div.body section, div.body .section) > ul {
         margin-left: 0;
-    }
-
-    li > ul {
-       /* Matches the 30px from the "ul, ol" selector above */
-        margin-left: 30px;
     }
 }
 

@@ -5,6 +5,8 @@ Changelog
 Next release (in development)
 -----------------------------
 
+- :bug:`162` Keep list markers inside boxed content on narrow screens.
+
 :git_tag:`1.0.0` -- 2024-07-26
 ------------------------------
 
